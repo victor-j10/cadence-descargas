@@ -43,4 +43,4 @@ Si algo no funciona, abre un issue en este repositorio con:
 
 ## Licencia
 
-Cadence © Grizzlyhub. Todos los derechos reservados.
+Cadence © Grizzlyhubs. Todos los derechos reservados.
